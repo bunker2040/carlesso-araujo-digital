@@ -5,6 +5,17 @@
    - demais textos curtos (botões, etiquetas): mínimo 14px */
 (function () {
   var MQ = window.matchMedia('(max-width: 768px)');
+  // Layout no celular: colunas lado a lado viram 1 coluna e nada passa da largura da tela
+  var st = document.createElement('style');
+  st.textContent = '@media (max-width:768px){' +
+    'html,body{overflow-x:clip !important;max-width:100%}' +
+    '[style*="grid-template-columns:1fr 1fr"],[style*="grid-template-columns: 1fr 1fr"],[style*="grid-template-columns:repeat(2"],[style*="grid-template-columns:repeat(3"],[style*="grid-template-columns:repeat(4"]{grid-template-columns:1fr !important;gap:28px !important}' +
+    '[style*="padding-top:60px"]{padding-top:0 !important}' +
+    'img,video,iframe,table{max-width:100% !important}' +
+    '.hero-geo,.hero-orb{max-width:100vw !important;overflow:hidden}' +
+  '}';
+  (document.head || document.documentElement).appendChild(st);
+
   function hasOwnText(el) {
     for (var n = el.firstChild; n; n = n.nextSibling)
       if (n.nodeType === 3 && n.nodeValue.trim().length > 1) return true;
