@@ -10,8 +10,8 @@
 <!-- SEO META -->
 <link rel="canonical" href="https://carlessoearaujo.com.br/">
 <meta name="robots" content="index,follow">
-<link rel="icon" type="image/jpeg" href="/logos/logo-aline.jpeg">
-<link rel="apple-touch-icon" href="/logos/logo-aline.jpeg">
+<link rel="icon" type="image/svg+xml" href="../logos/logo-escritorio.svg">
+<link rel="apple-touch-icon" href="../logos/logo-escritorio.svg">
 
 <!-- OPEN GRAPH / TWITTER CARD -->
 <meta property="og:type" content="website">
@@ -285,6 +285,7 @@ section{padding:96px 5vw}
 .area-link::after{content:'→';transition:transform 0.2s}
 .area-card:hover .area-link::after{transform:translateX(4px)}
 /* destaque para as 2 principais */
+.area-socia{font-family:'Cinzel',serif;font-size:9px;letter-spacing:0.25em;text-transform:uppercase;color:var(--gold-d);margin-bottom:8px}
 .area-card.destaque{border-top-color:var(--gold) !important}
 .area-card.destaque .area-icon{border-color:rgba(201,168,76,0.3);background:rgba(201,168,76,0.05)}
 .area-card.destaque .area-icon svg{stroke:var(--gold-l)}
@@ -528,7 +529,7 @@ footer{background:var(--black);border-top:1px solid rgba(201,168,76,0.08);paddin
 <!-- NAV -->
 <nav id="nav">
   <a class="nav-logo" href="#">
-    <img src="../../logos/logo-aline.jpeg" alt="Carlesso & Araujo Advogados" style="height:56px;width:auto;display:block">
+    <span class="nav-logo-mark" style="all:unset;font-family:'Cormorant Garamond',serif;font-size:38px;font-weight:300;line-height:1;color:var(--gold-l);letter-spacing:-6px;padding-right:6px">CA</span><span style="display:flex;flex-direction:column;gap:3px"><span class="nav-logo-text">CARLESSO &amp; ARAUJO</span><span style="font-family:'Cinzel',serif;font-size:9px;letter-spacing:0.45em;color:var(--gold)">ADVOGADOS</span></span>
   </a>
   <ul class="nav-links">
     <li><a href="#escritorio">Escritório</a></li>
@@ -681,7 +682,7 @@ footer{background:var(--black);border-top:1px solid rgba(201,168,76,0.08);paddin
         </div>
         <div class="socio-info">
           <div class="socio-name">Dra. Aline Carlesso</div>
-          <div class="socio-role">Sócia Fundadora · OAB/SP</div>
+          <div class="socio-role">Sócia Fundadora · OAB/SP 361.990</div>
           <div class="socio-divider"></div>
           <p class="socio-desc">Advogada com atuação em Direito Empresarial e Proteção Patrimonial. Assessora empresários, famílias e investidores na estruturação jurídica de negócios e patrimônios, com foco em prevenção, planejamento e estrutura sólida.</p>
           <div class="socio-tags">
@@ -738,36 +739,104 @@ footer{background:var(--black);border-top:1px solid rgba(201,168,76,0.08);paddin
     <div class="fade-in">
       <div class="eyebrow">Áreas de Atuação</div>
       <h2 class="sec-title">Onde atuamos com <em>profundidade técnica</em></h2>
-      <p class="sec-lead">Cada área é conduzida com critério técnico próprio e estratégias desenvolvidas para a realidade de cada cliente.</p>
+      <p class="sec-lead">Cada área é conduzida pela sócia responsável, com critério técnico próprio e estratégia para a realidade de cada cliente.</p>
     </div>
     <div class="areas-grid fade-in">
       <a class="area-card destaque" href="../site-dra-aline/empresarial/index.html">
         <div class="area-num">01</div>
         <div class="area-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+        <div class="area-socia">Dra. Aline</div>
         <h3>Direito Empresarial</h3>
-        <p>Assessoria jurídica para empresas — contratos, constituição, compliance, recuperação de crédito e disputas societárias.</p>
+        <p>Contratos, constituição de empresas, compliance, recuperação de crédito e disputas societárias.</p>
         <div class="area-link">Ver área</div>
       </a>
       <a class="area-card destaque" href="../site-dra-aline/patrimonial/index.html">
         <div class="area-num">02</div>
         <div class="area-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <div class="area-socia">Dra. Aline</div>
         <h3>Proteção Patrimonial</h3>
-        <p>Estruturas jurídicas para preservar e organizar patrimônios — holding familiar, planejamento sucessório e gestão de ativos.</p>
+        <p>Holding familiar, planejamento sucessório e organização do patrimônio da família.</p>
         <div class="area-link">Ver área</div>
       </a>
-      <a class="area-card" href="societario.html">
+      <a class="area-card " href="societario.html">
         <div class="area-num">03</div>
         <div class="area-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+        <div class="area-socia">Dra. Aline</div>
         <h3>Direito Societário</h3>
-        <p>Estruturação de sociedades, acordos de sócios, governança corporativa e reorganizações societárias estratégicas.</p>
+        <p>Acordo de sócios, entrada e saída de sócios, reorganizações e compra e venda de empresas.</p>
         <div class="area-link">Saiba mais</div>
       </a>
-      <a class="area-card" href="civil.html">
+      <a class="area-card destaque" href="#contato">
         <div class="area-num">04</div>
+        <div class="area-icon"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6z"/></svg></div>
+        <div class="area-socia">Dra. Fabiana</div>
+        <h3>Direito Criminal</h3>
+        <p>Defesa criminal e penal empresarial: crimes econômicos, tributários e contra a ordem financeira, com atuação preventiva.</p>
+        <div class="area-link">Falar com a sócia</div>
+      </a>
+      <a class="area-card destaque" href="civil.html">
+        <div class="area-num">05</div>
         <div class="area-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
-        <h3>Direito Civil</h3>
-        <p>Contratos, responsabilidade civil, relações obrigacionais e disputas patrimoniais entre pessoas físicas e jurídicas.</p>
+        <div class="area-socia">Dra. Fabiana</div>
+        <h3>Direito Civil e Contencioso</h3>
+        <p>Contratos, responsabilidade civil e processos de alta complexidade entre pessoas e empresas.</p>
         <div class="area-link">Saiba mais</div>
+      </a>
+      <a class="area-card " href="#contato">
+        <div class="area-num">06</div>
+        <div class="area-icon"><svg viewBox="0 0 24 24"><path d="M12 22V8M5 12l7-7 7 7"/><path d="M4 22h16"/></svg></div>
+        <div class="area-socia">Dra. Fabiana</div>
+        <h3>Governança Corporativa e ESG</h3>
+        <p>Estrutura de governança, conselhos, políticas internas e práticas ambientais, sociais e de governança.</p>
+        <div class="area-link">Falar com a sócia</div>
+      </a>
+      <a class="area-card " href="#contato">
+        <div class="area-num">07</div>
+        <div class="area-icon"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></div>
+        <div class="area-socia">Escritório</div>
+        <h3>Compliance e LGPD</h3>
+        <p>Programas de integridade, adequação à Lei Geral de Proteção de Dados e resposta a incidentes.</p>
+        <div class="area-link">Saiba mais</div>
+      </a>
+      <a class="area-card " href="#contato">
+        <div class="area-num">08</div>
+        <div class="area-icon"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-7 10 7z"/></svg></div>
+        <div class="area-socia">Escritório</div>
+        <h3>Agências Reguladoras</h3>
+        <p>Atuação junto a CVM, Banco Central, ANPD e demais órgãos reguladores: consultas, registros, defesas e processos administrativos.</p>
+        <div class="area-link">Saiba mais</div>
+      </a>
+      <a class="area-card " href="digital/index.html">
+        <div class="area-num">09</div>
+        <div class="area-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 8h4.5a2 2 0 010 4H9h5a2 2 0 010 4H9zM11 6v2M11 16v2"/></svg></div>
+        <div class="area-socia">Escritório</div>
+        <h3>Criptoativos e Direito Digital</h3>
+        <p>Regularização de criptoativos na Receita, Banco Central e CVM, recuperação de ativos digitais, smart contracts e crimes cibernéticos.</p>
+        <div class="area-link">Ver área</div>
+      </a>
+      <a class="area-card " href="digital/index.html">
+        <div class="area-num">10</div>
+        <div class="area-icon"><svg viewBox="0 0 24 24"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div>
+        <div class="area-socia">Escritório</div>
+        <h3>Listagem em Corretoras</h3>
+        <p>Estruturação jurídica para listar tokens e projetos em corretoras (exchanges): documentação, enquadramento regulatório, KYC e AML.</p>
+        <div class="area-link">Ver área</div>
+      </a>
+      <a class="area-card " href="rwa/index.html">
+        <div class="area-num">11</div>
+        <div class="area-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></div>
+        <div class="area-socia">Escritório</div>
+        <h3>RWA e Tokenização</h3>
+        <p>Tokenização de imóveis, agronegócio, recebíveis e commodities, com classificação do token e oferta conforme a CVM.</p>
+        <div class="area-link">Ver área</div>
+      </a>
+      <a class="area-card " href="pt/index.html">
+        <div class="area-num">12</div>
+        <div class="area-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 010 20M12 2a15 15 0 000 20"/></svg></div>
+        <div class="area-socia">Escritório</div>
+        <h3>Direito Internacional</h3>
+        <p>Cidadanias europeias (italiana, portuguesa, espanhola), residência fiscal internacional e estruturas no exterior.</p>
+        <div class="area-link">Ver área</div>
       </a>
     </div>
   </div>

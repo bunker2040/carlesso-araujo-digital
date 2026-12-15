@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d98b"/><stop offset=".5" stop-color="#c9a84c"/><stop offset="1" stop-color="#8a6d22"/></linearGradient></defs>
+<rect width="600" height="600" fill="#0a0a0a"/>
+<rect x="18" y="18" width="564" height="564" fill="none" stroke="url(#g)" stroke-width="3"/>
+<text x="268" y="330" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="250" font-weight="300" fill="url(#g)">C</text>
+<text x="338" y="372" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="250" font-weight="300" fill="url(#g)">A</text>
+<text x="300" y="450" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="40" letter-spacing="4" fill="url(#g)">CARLESSO &amp; ARAUJO</text>
+<line x1="170" y1="478" x2="280" y2="478" stroke="url(#g)" stroke-width="1.5"/><path d="M300 471l7 7-7 7-7-7z" fill="url(#g)"/><line x1="320" y1="478" x2="430" y2="478" stroke="url(#g)" stroke-width="1.5"/>
+<text x="300" y="520" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="24" letter-spacing="12" fill="url(#g)">ADVOGADOS</text>
+</svg>
