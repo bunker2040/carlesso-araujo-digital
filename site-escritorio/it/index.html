@@ -26,9 +26,13 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:18px 5vw;display:fle
 .nav-center a{font-size:10px;letter-spacing:0.16em;color:rgba(200,208,216,0.45);text-decoration:none;text-transform:uppercase;transition:color 0.2s}
 .nav-center a:hover{color:var(--silver-l)}
 .nav-right{display:flex;align-items:center;gap:20px}
-.lang-switcher{display:flex;gap:10px}
-.lang-switcher a{font-size:10px;letter-spacing:0.1em;color:rgba(200,208,216,0.35);text-decoration:none;transition:color 0.2s;font-family:'Cinzel',serif}
-.lang-switcher a:hover{color:var(--silver-l)}
+.lang-switcher{display:flex;gap:8px}
+.lang-switcher a,.mobile-langs a,.foot-langs a,.lang-hero a{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(201,168,76,0.35);border-radius:20px;font-family:'Cinzel',serif;font-size:11px;letter-spacing:0.12em;color:#E8C97A !important;text-decoration:none;background:rgba(201,168,76,0.06);transition:all .2s}
+.lang-switcher a .fl,.mobile-langs a .fl,.foot-langs a .fl,.lang-hero a .fl{font-size:18px;line-height:1}
+.lang-switcher a:hover,.mobile-langs a:hover,.foot-langs a:hover,.lang-hero a:hover{background:rgba(201,168,76,0.18);border-color:#C9A84C}
+.lang-switcher a.on,.mobile-langs a.on,.foot-langs a.on,.lang-hero a.on{background:linear-gradient(135deg,#8A6A1F,#C9A84C);color:#06080A !important;border-color:#C9A84C}
+.lang-hero{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:22px 0 4px}
+.lang-hero .lh-lbl{font-family:'Cinzel',serif;font-size:10px;letter-spacing:0.3em;text-transform:uppercase;color:#C9A84C;margin-right:4px}
 .nav-cta{padding:8px 20px;border:1px solid rgba(200,208,216,0.3);font-family:'Cinzel',serif;font-size:10px;letter-spacing:0.18em;color:var(--silver);text-decoration:none;text-transform:uppercase;transition:all 0.25s}
 .nav-cta:hover{background:rgba(200,208,216,0.07);border-color:var(--silver-l)}
 .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
@@ -101,6 +105,7 @@ section{padding:88px 5vw}
 .cid-card{background:var(--black3);padding:40px 32px;position:relative;overflow:hidden;transition:background 0.3s;border-bottom:2px solid transparent}
 .cid-card:hover{background:var(--black4)}
 .cid-it:hover{border-bottom-color:#009246}
+.cid-uy:hover{border-bottom-color:#0038A8}.cid-py:hover{border-bottom-color:#D52B1E}.cid-ar:hover{border-bottom-color:#74ACDF}.cid-la{grid-column:1/-1}.cid-la:hover{border-bottom-color:#C9A84C}
 .cid-pt:hover{border-bottom-color:#006600}
 .cid-es:hover{border-bottom-color:#c60b1e}
 .cid-flag{font-size:40px;margin-bottom:18px;display:block}
@@ -215,13 +220,13 @@ footer{background:var(--black);border-top:1px solid rgba(200,208,216,0.07);paddi
     <li><a href="#contato">Contatti</a></li>
   </ul>
   <div class="nav-right">
-    <div class="lang-switcher"><a href="/index.html" >🇧🇷 PT</a><a href="/en/index.html" >🇺🇸 EN</a><a href="/es/index.html" >🇪🇸 ES</a><a href="/it/index.html" style="color:var(--silver-l)">🇮🇹 IT</a></div>
+    <div class="lang-switcher"><a href="../pt/index.html" hreflang="pt"><span class="fl">🇧🇷</span>PT</a><a href="../en/index.html" hreflang="en"><span class="fl">🇺🇸</span>EN</a><a href="../es/index.html" hreflang="es"><span class="fl">🇪🇸</span>ES</a><a href="../it/index.html" class="on" hreflang="it"><span class="fl">🇮🇹</span>IT</a></div>
     <a class="nav-cta" href="https://wa.me/5511924892244" target="_blank">Contattateci</a>
   </div>
   <button class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
-  <div class="mobile-langs"><a href="/index.html" >🇧🇷 PT</a><a href="/en/index.html" >🇺🇸 EN</a><a href="/es/index.html" >🇪🇸 ES</a><a href="/it/index.html" style="color:var(--silver-l)">🇮🇹 IT</a></div>
+  <div class="mobile-langs"><a href="../pt/index.html" hreflang="pt"><span class="fl">🇧🇷</span>PT</a><a href="../en/index.html" hreflang="en"><span class="fl">🇺🇸</span>EN</a><a href="../es/index.html" hreflang="es"><span class="fl">🇪🇸</span>ES</a><a href="../it/index.html" class="on" hreflang="it"><span class="fl">🇮🇹</span>IT</a></div>
   <a href="#areas" onclick="toggleMenu()">Aree</a>
   <a href="#internacional" onclick="toggleMenu()">Internazionale</a>
   <a href="#socios" onclick="toggleMenu()">Socie</a>
@@ -237,6 +242,8 @@ footer{background:var(--black);border-top:1px solid rgba(200,208,216,0.07);paddi
       <div class="hero-eyebrow">Studio Legale · São Paulo · Brasile · Internazionale</div>
       <h1 class="hero-h1">Soluzioni legali che proteggono,<em>strutturano e fanno crescere</em></h1>
       <p class="hero-sub">Carlesso & Araujo Advogados unisce competenza tecnica, operatività nazionale e presenza internazionale — dalla pianificazione strategica al contenzioso in qualsiasi tribunale in Brasile e all'estero.</p>
+      <div class="lang-hero"><span class="lh-lbl">Assistenza in 4 lingue</span><a href="../pt/index.html" hreflang="pt"><span class="fl">🇧🇷</span>PT</a><a href="../en/index.html" hreflang="en"><span class="fl">🇺🇸</span>EN</a><a href="../es/index.html" hreflang="es"><span class="fl">🇪🇸</span>ES</a><a href="../it/index.html" class="on" hreflang="it"><span class="fl">🇮🇹</span>IT</a></div>
+
       <div class="hero-actions">
         <a class="btn-silver" href="https://wa.me/5511924892244" target="_blank">
           <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
@@ -248,7 +255,7 @@ footer{background:var(--black);border-top:1px solid rgba(200,208,216,0.07);paddi
     <div class="hero-stats fade-in">
       <div class="hero-stat"><div class="hero-stat-num">SP</div><div class="hero-stat-lbl">Sede · São Paulo</div></div>
       <div class="hero-stat"><div class="hero-stat-num">BR</div><div class="hero-stat-lbl">Operatività Nazionale</div></div>
-      <div class="hero-stat"><div class="hero-stat-num">3</div><div class="hero-stat-lbl">Cittadinanze Europee</div></div>
+      <div class="hero-stat"><div class="hero-stat-num">7+</div><div class="hero-stat-lbl">Cittadinanze · Europa e America Latina</div></div>
       <div class="hero-stat"><div class="hero-stat-num">4</div><div class="hero-stat-lbl">Lingue di Assistenza</div></div>
     </div>
   </div>
@@ -296,14 +303,14 @@ footer{background:var(--black);border-top:1px solid rgba(200,208,216,0.07);paddi
       <div class="area-card">
         <div class="area-num">04</div>
         <div class="area-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div>
-        <h3>Cittadinanze Europee</h3>
-        <p>Cittadinanza Italiana · Cittadinanza Portoghese · Cittadinanza Spagnola</p>
+        <h3>Cittadinanze Europee e Latinoamericane</h3>
+        <p>Italia · Portogallo · Spagna · Uruguay · Paraguay · Argentina · America Latina</p>
       </div>
       <div class="area-card">
         <div class="area-num">05</div>
         <div class="area-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></div>
         <h3>Residenza Fiscale Internazionale</h3>
-        <p>Portugal · Itália · Espanha · Dubai · Qualquer país</p>
+        <p>Europa · Americhe (Uruguay, Paraguay, Panama, USA) · Dubai</p>
       </div>
       <div class="area-card">
         <div class="area-num">06</div>
@@ -322,7 +329,7 @@ footer{background:var(--black);border-top:1px solid rgba(200,208,216,0.07);paddi
   <div class="inner">
     <div class="fade-in">
       <div class="eyebrow">Pratica Internazionale</div>
-      <h2 class="sec-title">Cittadinanze Europee</h2>
+      <h2 class="sec-title">Cittadinanze <em>Europee e Latinoamericane</em></h2>
     </div>
     <div class="cid-grid fade-in">
       <div class="cid-card cid-it">
@@ -338,7 +345,27 @@ footer{background:var(--black);border-top:1px solid rgba(200,208,216,0.07);paddi
       <div class="cid-card cid-es">
         <span class="cid-flag">🇪🇸</span>
         <h4>Cittadinanza Spagnola</h4>
-        <p>Cittadinanza spagnola tramite la Legge sulla Memoria Democratica e per ascendenza. Consulenza specializzata con partner a Madrid.</p>
+        <p>Cittadinanza spagnola tramite la Legge sulla Memoria Democratica e per ascendenza. Assistenza con partner a Madrid.</p>
+      </div>
+      <div class="cid-card cid-uy">
+        <span class="cid-flag">🇺🇾</span>
+        <h4>Uruguay</h4>
+        <p>Residenza legale e, dopo il periodo di residenza richiesto, cittadinanza legale uruguaiana. Assistenza fino al rilascio del documento.</p>
+      </div>
+      <div class="cid-card cid-py">
+        <span class="cid-flag">🇵🇾</span>
+        <h4>Paraguay</h4>
+        <p>Residenza temporanea e permanente tramite l'Accordo Mercosur e naturalizzazione al raggiungimento del periodo di residenza.</p>
+      </div>
+      <div class="cid-card cid-ar">
+        <span class="cid-flag">🇦🇷</span>
+        <h4>Argentina</h4>
+        <p>Residenza tramite l'Accordo Mercosur e cittadinanza per naturalizzazione, con assistenza dall'inizio alla fine.</p>
+      </div>
+      <div class="cid-card cid-la">
+        <span class="cid-flag">🌎</span>
+        <h4>Altri paesi dell'America Latina</h4>
+        <p>Cile, Colombia, Messico, Perù, Bolivia, Ecuador e altri: residenza (tramite l'Accordo Mercosur, ove applicabile) e naturalizzazione, secondo la legge di ciascun paese.</p>
       </div>
     </div>
     <div class="res-box fade-in">
@@ -350,7 +377,7 @@ footer{background:var(--black);border-top:1px solid rgba(200,208,216,0.07);paddi
         </div>
         <div>
           <div style="font-family:'Cinzel',serif;font-size:9px;letter-spacing:0.3em;color:var(--gold);text-transform:uppercase;margin-bottom:14px">Países disponíveis</div>
-          <div class="res-tags"><span class="res-tag">Portogallo — NHR</span><span class="res-tag">Italia — Regime Forfetario</span><span class="res-tag">Spagna — Legge Beckham</span><span class="res-tag">Dubai — UAE</span><span class="res-tag">Paraguay</span><span class="res-tag">USA</span><span class="res-tag">Altri paesi</span></div>
+          <div class="res-tags"><span class="res-tag">Portogallo — IFICI (nuovo NHR)</span><span class="res-tag">Italia — Regime Forfetario</span><span class="res-tag">Spagna — Legge Beckham</span><span class="res-tag">Dubai — UAE</span><span class="res-tag">Uruguay — Residenza Fiscale</span><span class="res-tag">Paraguay</span><span class="res-tag">Panama</span><span class="res-tag">USA</span><span class="res-tag">Altri paesi</span></div>
         </div>
       </div>
     </div>
@@ -364,7 +391,7 @@ footer{background:var(--black);border-top:1px solid rgba(200,208,216,0.07);paddi
   <div class="inner">
     <div class="fade-in">
       <div class="eyebrow">Socie</div>
-      <h2 class="sec-title">Dra. Aline Carlesso <em>&</em> Dra. Araujo</h2>
+      <h2 class="sec-title">Dra. Aline Carlesso <em>&amp;</em> Dra. Fabiana Araujo</h2>
     </div>
     <div class="socios-grid fade-in">
       <div class="socio-card">
@@ -373,9 +400,9 @@ footer{background:var(--black);border-top:1px solid rgba(200,208,216,0.07);paddi
         </div>
         <div class="socio-info">
           <div class="socio-name">Dra. Aline Carlesso</div>
-          <div class="socio-role">OAB/SP · Empresarial & Patrimonial</div>
+          <div class="socio-role">OAB/SP 361.990 · Societario e Patrimoniale</div>
           <div class="socio-line"></div>
-          <p class="socio-desc">Especialista em Direito Empresarial, Proteção Patrimonial e assessoria internacional. Lidera o escritório com foco em soluções jurídicas estratégicas e atendimento personalizado.</p>
+          <p class="socio-desc">Opera in Diritto Societario, Protezione Patrimoniale e consulenza internazionale. Guida lo studio con attenzione a soluzioni legali strategiche e a un servizio personalizzato.</p>
           <div class="socio-tags">
             <span class="socio-tag">Empresarial</span><span class="socio-tag">Patrimonial</span>
             <span class="socio-tag">Cidadania</span><span class="socio-tag">Internacional</span>
@@ -384,18 +411,13 @@ footer{background:var(--black);border-top:1px solid rgba(200,208,216,0.07);paddi
       </div>
       <div class="socio-card">
         <div class="socio-photo-wrap">
-          <div style="width:100%;height:100%;background:linear-gradient(135deg,#0C0E12,#181C22);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px">
-  <div style="width:90px;height:90px;border-radius:50%;border:1px solid rgba(200,208,216,0.25);display:flex;align-items:center;justify-content:center;background:rgba(200,208,216,0.05);box-shadow:0 0 30px rgba(200,208,216,0.08)">
-    <span style="font-family:Cinzel,serif;font-size:28px;font-weight:600;background:linear-gradient(135deg,#E2E8EE,#C8D0D8,#7A8899);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:0.05em">FA</span>
-  </div>
-  <span style="font-family:Cinzel,serif;font-size:9px;letter-spacing:0.35em;color:rgba(200,208,216,0.3);text-transform:uppercase">Foto em breve</span>
-</div>
+          <img class="socio-photo" src="../img/fabiana-solo.jpeg" alt="Dra. Fabiana Araujo" style="object-position:top">
         </div>
         <div class="socio-info">
           <div class="socio-name">Dra. Fabiana Araujo</div>
-          <div class="socio-role">OAB/SP · Criminal & Empresarial</div>
+          <div class="socio-role">OAB/SP · Penale e Societario</div>
           <div class="socio-line"></div>
-          <p class="socio-desc">MBA USP/Esalq. Especialista em Criminal, Cível, Governança Corporativa e ESG. Atuação nacional com foco em proteção jurídica preventiva.</p>
+          <p class="socio-desc">MBA presso USP/Esalq. Opera in Diritto Penale, Civile, Governance Societaria ed ESG, con attenzione alla tutela legale preventiva e strategica, in Brasile e nei casi con riflessi all'estero.</p>
           <div class="socio-tags">
             <span class="socio-tag">Criminal</span><span class="socio-tag">Penal Empresarial</span>
             <span class="socio-tag">Nacional</span>
@@ -458,7 +480,7 @@ footer{background:var(--black);border-top:1px solid rgba(200,208,216,0.07);paddi
 <footer>
   <div class="footer-inner">
     <div class="foot-logo">Carlesso & Araujo Advogados</div>
-    <div class="foot-langs"><a href="/index.html" >🇧🇷 PT</a><a href="/en/index.html" >🇺🇸 EN</a><a href="/es/index.html" >🇪🇸 ES</a><a href="/it/index.html" style="color:var(--silver-l)">🇮🇹 IT</a></div>
+    <div class="foot-langs"><a href="../pt/index.html" hreflang="pt"><span class="fl">🇧🇷</span>PT</a><a href="../en/index.html" hreflang="en"><span class="fl">🇺🇸</span>EN</a><a href="../es/index.html" hreflang="es"><span class="fl">🇪🇸</span>ES</a><a href="../it/index.html" class="on" hreflang="it"><span class="fl">🇮🇹</span>IT</a></div>
     <div class="foot-copy">© 2025 Carlesso & Araujo Advogados · OAB/SP · Tutti i diritti riservati</div>
   </div>
 </footer>
@@ -491,5 +513,6 @@ function sendForm(e){
   window.open('https://wa.me/5511924892244?text='+txt,'_blank');
 }
 </script>
+<a id="btnVoltar" href="../index.html" style="position:fixed;left:18px;bottom:22px;z-index:9999;display:inline-flex;align-items:center;gap:8px;padding:11px 18px;background:rgba(10,10,10,0.88);border:1px solid #C9A84C;color:#E8C97A;font-family:Cinzel,Georgia,serif;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;text-decoration:none;backdrop-filter:blur(6px);box-shadow:0 4px 18px rgba(0,0,0,0.4)">&larr; Torna al sito</a>
 </body>
 </html>
